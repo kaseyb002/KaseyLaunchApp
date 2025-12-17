@@ -1,0 +1,15 @@
+{
+  "originHash" : "4bb99f079acab4e7bc5951aafaed93665a4fe0db3a48e28d41c71f5da6d1faeb",
+  "pins" : [
+    {
+      "identity" : "kaseyextensions",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/kaseyb002/KaseyExtensions",
+      "state" : {
+        "branch" : "main",
+        "revision" : "5c0ef290155b203faa1c928cbf071d8ed3af4da6"
+      }
+    }
+  ],
+  "version" : 3
+}
