@@ -1,5 +1,6 @@
 import SwiftUI
 
+/// Presents a Launch View to give you an opportunity to do any required async setup before launching the app.
 @MainActor
 public func presentLaunchApp<AppRequiredData>(
     dataStore: any DataStore<AppRequiredData>,
